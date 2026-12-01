@@ -19,9 +19,17 @@ export interface CaseStudy {
  * Casos de estudio indexados por slug, en orden de lectura.
  */
 export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
+  sunra: {
+    slug: 'sunra',
+    number: '01',
+    href: 'https://sunracolombia.com/',
+    repository: null,
+    ordered: true,
+    next: 'perfil',
+  },
   perfil: {
     slug: 'perfil',
-    number: '01',
+    number: '02',
     href: SOCIAL_LINKS.github,
     repository: 'JJBeta-Dev',
     ordered: false,
@@ -29,7 +37,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
   },
   tailwind: {
     slug: 'tailwind',
-    number: '02',
+    number: '03',
     href: `${SOCIAL_LINKS.github}/tailwind-strict-colors`,
     repository: 'tailwind-strict-colors',
     ordered: false,
@@ -37,7 +45,7 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
   },
   asistente: {
     slug: 'asistente',
-    number: '03',
+    number: '04',
     href: null,
     repository: null,
     ordered: true,
@@ -45,11 +53,11 @@ export const CASE_STUDIES: Record<CaseSlug, CaseStudy> = {
   },
   tarjeta: {
     slug: 'tarjeta',
-    number: '04',
+    number: '05',
     href: null,
     repository: null,
     ordered: true,
-    next: 'perfil',
+    next: 'sunra',
   },
 }
 
