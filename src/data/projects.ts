@@ -46,8 +46,8 @@ export const PROJECT_IMAGES = {
  */
 export const PROJECTS: readonly Project[] = [
   { id: 'sunra', slug: 'sunra', image: PROJECT_IMAGES.sunra, disciplines: ['design', 'dev'] },
-  { id: 'perfil', slug: 'perfil', image: PROJECT_IMAGES.perfil, disciplines: ['design', 'dev'] },
-  { id: 'tailwind', slug: 'tailwind', image: PROJECT_IMAGES.tailwind, disciplines: ['dev'] },
   { id: 'tarjeta', slug: 'tarjeta', image: PROJECT_IMAGES.tarjeta, disciplines: ['design'] },
+  { id: 'tailwind', slug: 'tailwind', image: PROJECT_IMAGES.tailwind, disciplines: ['dev'] },
+  { id: 'perfil', slug: 'perfil', image: PROJECT_IMAGES.perfil, disciplines: ['design', 'dev'] },
   { id: 'asistente', slug: 'asistente', image: PROJECT_IMAGES.asistente, disciplines: ['dev'] },
 ]

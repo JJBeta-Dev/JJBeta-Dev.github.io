@@ -194,13 +194,15 @@ describe.each([
     expect(await within(dialog).findByText(/v0\.1\.0/)).toBeInTheDocument()
     intersectAll(true)
 
-    await user.click(within(dialog).getByRole('link', { name: /Tailwind Strict Colors/ }))
-    expect(await screen.findByRole('heading', { name: /respetado/ }, { timeout: 3000 })).toBeInTheDocument()
+    await user.click(within(dialog).getByRole('link', { name: /Asistente de tareas con IA/ }))
+    expect(
+      await screen.findByRole('heading', { name: /sin tocar nada/ }, { timeout: 3000 }),
+    ).toBeInTheDocument()
 
     await user.keyboard('{Escape}{Escape}')
     await vi.waitFor(() => expect(screen.queryByRole('dialog')).toBeNull(), { timeout: 4000 })
     expect(screen.getByRole('main')).not.toHaveAttribute('inert')
-    await vi.waitFor(() => expect(document.activeElement).toHaveAttribute('data-case-link', 'tailwind'))
+    await vi.waitFor(() => expect(document.activeElement).toHaveAttribute('data-case-link', 'asistente'))
   })
 
   it('un clic con Ctrl sobre una tarjeta se deja al navegador (pestaña nueva)', async () => {

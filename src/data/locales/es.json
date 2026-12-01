@@ -247,25 +247,25 @@
       "decisions": "<b>Una sola pieza</b>: las secciones se conectan con curvas en vez de cortes, así la página se lee de corrido. <b>Cada bloque termina en una acción</b>: cotizar, ver una tienda, pedir un repuesto o postularse. <b>Componentes accesibles de base</b>: acordeones y controles sobre Radix UI, que ya resuelve el teclado y los lectores de pantalla.",
       "result": "Un sitio en producción en sunracolombia.com, con 100 en SEO y 97 en accesibilidad según Lighthouse, para que Sunra presente sus modelos, muestre su red de tiendas y reciba solicitudes de nuevos distribuidores."
     },
-    "perfil": {
-      "kicker": "Caso 02 · Identidad y automatización",
-      "title": "Un perfil que se <acc>cuida solo</acc>",
-      "plainTitle": "Un perfil que se cuida solo",
-      "description": "Cómo diseñé un perfil de GitHub con identidad propia, paneles SVG generativos y un workflow que lo actualiza cada día.",
-      "role": "Diseño y desarrollo",
+    "tarjeta": {
+      "kicker": "Caso 02 · Diseño de marca",
+      "title": "Mi marca, <acc>en tu bolsillo</acc>",
+      "plainTitle": "Mi marca, en tu bolsillo",
+      "description": "Cómo llevé la identidad de mi portafolio a una tarjeta de presentación impresa: lenguaje de cliente, color pensado para tinta y barniz en relieve.",
+      "role": "Dirección de arte, diseño y preparación para imprenta",
       "year": "2026",
-      "stack": "Figma, Node, SVG, opentype.js, GitHub Actions",
-      "linkLabel": "Ver perfil ↗",
-      "challenge": "Un perfil de GitHub suele ser una lista de repositorios. Quería que en diez segundos alguien entendiera quién soy, qué hago y con qué herramientas, sin leer un párrafo largo.",
+      "stack": "HTML y CSS, Playwright, perfiles de color CMYK",
+      "linkLabel": "Pieza impresa",
+      "challenge": "Una tarjeta tiene tres segundos para decir quién eres. Tenía que verse igual de mía que la web, entenderse sin saber nada de tecnología y sobrevivir a la imprenta, donde el morado de pantalla no existe en tinta.",
       "work": [
-        "Una identidad propia en morado <b>#390050</b> y negro, con ornamentos de suminagashi.",
-        "Paneles SVG generados con Node que miden cada texto con opentype.js, para que nada se corte.",
-        "Un banner que explica el nombre: (J)erónimo (J)iménez (BETA)ncur.",
-        "Un panel que muestra un flujo de automatización real, nodo por nodo.",
-        "Un workflow de GitHub Actions que regenera la actividad todos los días."
+        "El frente repite la portada de la web: «¡Quiubo! Soy JJBeta», las esferas y yo sentado en la cinta blanca.",
+        "Una promesa que entiende cualquiera: <b>Convierto tu idea en algo que funciona</b>, con mis tres servicios debajo.",
+        "El reverso se divide en dos bloques: quién soy arriba y cómo contactarme abajo, con un QR que dice qué gana quien lo escanea.",
+        "Archivo de imprenta en CMYK a 600 ppp, con sangrado, márgenes seguros medidos y el morado ajustado a una tinta real.",
+        "Una máscara de barniz UV para que «¡Quiubo!», mi nombre y las esferas tengan brillo en relieve sobre el laminado mate."
       ],
-      "decisions": "<b>SVG y no PNG:</b> nítido en cualquier pantalla, liviano y con texto medible. <b>Versión en texto</b> dentro de un desplegable, con diagramas Mermaid, para lectores de pantalla y para quien prefiera leer. <b>Stack curado:</b> solo lo que uso de verdad, sin inflar la lista.",
-      "result": "Un perfil con identidad que se actualiza solo cada día y cuenta la misma historia a un reclutador, a un desarrollador y a un lector de pantalla."
+      "decisions": "<b>Lenguaje de cliente</b> en vez de jerga técnica: nada de herramientas, solo lo que la persona gana. <b>Menos elementos</b> que en la web: dos esferas y una sola forma blanca, porque en 9 cm todo compite. <b>Color para tinta</b>: sin amarillo en el morado, que es lo que lo ensucia al imprimir.",
+      "result": "Una pieza que se reconoce como parte de la misma marca que mi web y mis redes, lista para imprenta, con una versión digital para compartir y un contacto que se guarda en el celular con un toque."
     },
     "tailwind": {
       "kicker": "Caso 03 · Herramienta para desarrolladores",
@@ -286,8 +286,28 @@
       "decisions": "<b>Cero configuración:</b> no depende de ESLint; lee el CSS directamente. <b>Sugerencias con criterio:</b> se ordenan por cercanía de color real y, si el valor usa <code>oklch()</code> o <code>color-mix()</code>, por significado (danger, success, neutral). <b>Código mantenible:</b> TypeScript documentado con TSDoc y un CI que valida tipos, lint, formato y pruebas en cada push.",
       "result": "Una herramienta instalable desde Releases que convierte una regla del sistema de diseño en algo que el editor cuida por ti, con un reemplazo literal porque Tailwind genera la utilidad desde cada token."
     },
+    "perfil": {
+      "kicker": "Caso 04 · Identidad y automatización",
+      "title": "Un perfil que se <acc>cuida solo</acc>",
+      "plainTitle": "Un perfil que se cuida solo",
+      "description": "Cómo diseñé un perfil de GitHub con identidad propia, paneles SVG generativos y un workflow que lo actualiza cada día.",
+      "role": "Diseño y desarrollo",
+      "year": "2026",
+      "stack": "Figma, Node, SVG, opentype.js, GitHub Actions",
+      "linkLabel": "Ver perfil ↗",
+      "challenge": "Un perfil de GitHub suele ser una lista de repositorios. Quería que en diez segundos alguien entendiera quién soy, qué hago y con qué herramientas, sin leer un párrafo largo.",
+      "work": [
+        "Una identidad propia en morado <b>#390050</b> y negro, con ornamentos de suminagashi.",
+        "Paneles SVG generados con Node que miden cada texto con opentype.js, para que nada se corte.",
+        "Un banner que explica el nombre: (J)erónimo (J)iménez (BETA)ncur.",
+        "Un panel que muestra un flujo de automatización real, nodo por nodo.",
+        "Un workflow de GitHub Actions que regenera la actividad todos los días."
+      ],
+      "decisions": "<b>SVG y no PNG:</b> nítido en cualquier pantalla, liviano y con texto medible. <b>Versión en texto</b> dentro de un desplegable, con diagramas Mermaid, para lectores de pantalla y para quien prefiera leer. <b>Stack curado:</b> solo lo que uso de verdad, sin inflar la lista.",
+      "result": "Un perfil con identidad que se actualiza solo cada día y cuenta la misma historia a un reclutador, a un desarrollador y a un lector de pantalla."
+    },
     "asistente": {
-      "kicker": "Caso 04 · Automatización",
+      "kicker": "Caso 05 · Automatización",
       "title": "De la reunión a Notion, <acc>sin tocar nada</acc>",
       "plainTitle": "De la reunión a Notion, sin tocar nada",
       "description": "Un asistente en Make que convierte notas de voz de Telegram en tareas asignadas en Notion con Groq y Gemini.",
@@ -305,26 +325,6 @@
       ],
       "decisions": "<b>Make</b> para iterar rápido y ver el flujo completo de un vistazo. <b>Groq</b> para transcribir sin esperas. <b>Gemini</b> para pasar de lenguaje natural a tareas estructuradas. <b>Confirmación en Telegram</b> para cerrar el ciclo donde empezó.",
       "result": "Una nota de voz se convierte en una tarea asignada en Notion sin abrir otra aplicación. Diseñar el flujo fue diseñar una experiencia: la mejor interfaz aquí es la que no se ve."
-    },
-    "tarjeta": {
-      "kicker": "Caso 05 · Diseño de marca",
-      "title": "Mi marca, <acc>en tu bolsillo</acc>",
-      "plainTitle": "Mi marca, en tu bolsillo",
-      "description": "Cómo llevé la identidad de mi portafolio a una tarjeta de presentación impresa: lenguaje de cliente, color pensado para tinta y barniz en relieve.",
-      "role": "Dirección de arte, diseño y preparación para imprenta",
-      "year": "2026",
-      "stack": "HTML y CSS, Playwright, perfiles de color CMYK",
-      "linkLabel": "Pieza impresa",
-      "challenge": "Una tarjeta tiene tres segundos para decir quién eres. Tenía que verse igual de mía que la web, entenderse sin saber nada de tecnología y sobrevivir a la imprenta, donde el morado de pantalla no existe en tinta.",
-      "work": [
-        "El frente repite la portada de la web: «¡Quiubo! Soy JJBeta», las esferas y yo sentado en la cinta blanca.",
-        "Una promesa que entiende cualquiera: <b>Convierto tu idea en algo que funciona</b>, con mis tres servicios debajo.",
-        "El reverso se divide en dos bloques: quién soy arriba y cómo contactarme abajo, con un QR que dice qué gana quien lo escanea.",
-        "Archivo de imprenta en CMYK a 600 ppp, con sangrado, márgenes seguros medidos y el morado ajustado a una tinta real.",
-        "Una máscara de barniz UV para que «¡Quiubo!», mi nombre y las esferas tengan brillo en relieve sobre el laminado mate."
-      ],
-      "decisions": "<b>Lenguaje de cliente</b> en vez de jerga técnica: nada de herramientas, solo lo que la persona gana. <b>Menos elementos</b> que en la web: dos esferas y una sola forma blanca, porque en 9 cm todo compite. <b>Color para tinta</b>: sin amarillo en el morado, que es lo que lo ensucia al imprimir.",
-      "result": "Una pieza que se reconoce como parte de la misma marca que mi web y mis redes, lista para imprenta, con una versión digital para compartir y un contacto que se guarda en el celular con un toque."
     }
   },
   "toasts": {
