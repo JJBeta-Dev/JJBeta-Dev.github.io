@@ -112,6 +112,12 @@
     }
   },
   "projects": {
+    "sunra": {
+      "title": "Sunra Colombia: una marca global en la web",
+      "description": "Del papel a Figma y de Figma a React: modelos, mapa de tiendas, repuestos y un embudo para captar distribuidores.",
+      "tags": ["Figma", "React", "UX"],
+      "alt": "Página de inicio de Sunra Colombia: una moto eléctrica blanca frente a una ciudad entre montañas, con el titular «La marca número 1 mundial en motos eléctricas llega a Colombia»"
+    },
     "perfil": {
       "title": "Sistema visual de mi perfil",
       "description": "Identidad, paneles SVG generativos y un workflow que los actualiza cada día.",
@@ -123,11 +129,6 @@
       "description": "Extensión de VS Code para respetar tu sistema de diseño.",
       "tags": ["TypeScript", "TSDoc", "CI"],
       "alt": "Demo de la extensión reemplazando text-red-500 por un token del tema"
-    },
-    "sunra": {
-      "title": "Web para una marca de movilidad eléctrica",
-      "description": "Diseñada en Figma y desarrollada en React. Llega cuando salga al aire.",
-      "tags": ["Figma", "React", "UX"]
     },
     "asistente": {
       "title": "Asistente de tareas con IA",
@@ -226,8 +227,28 @@
     }
   },
   "cases": {
+    "sunra": {
+      "kicker": "Caso 01 · Diseño y desarrollo web",
+      "title": "Una marca global, <acc>aterrizada en Colombia</acc>",
+      "plainTitle": "Una marca global, aterrizada en Colombia",
+      "description": "Cómo diseñé y desarrollé la web de Sunra Colombia: un selector de modelos, un mapa de tiendas, un catálogo de repuestos y un embudo para captar distribuidores, con transiciones entre páginas.",
+      "role": "Diseño UX/UI y desarrollo Front-End en Asincode",
+      "year": "2026",
+      "stack": "React, React Router, Tailwind CSS, Radix UI, TanStack Query, Zod, Lenis, Tabler Icons",
+      "linkLabel": "Ver el sitio ↗",
+      "challenge": "Sunra es una marca mundial de motos eléctricas que llegaba a Colombia sin que casi nadie la conociera. La web tenía que hacer tres cosas a la vez: enamorar con los modelos, decir dónde comprarlos y repararlos, y convencer a nuevos distribuidores de unirse.",
+      "work": [
+        "Empecé en papel y lápiz: el recorrido del visitante y cómo cada sección lleva a la siguiente, de los modelos a las tiendas, los repuestos y los distribuidores.",
+        "Lo pasé a Figma con un sistema propio: secciones claras y oscuras unidas por curvas, una máscara diagonal repetida en las fotos y una palabra en cursiva amarilla como hilo de cada titular.",
+        "Diseñé lo que hace útil la página: un selector de modelos con ficha técnica y cotización, un mapa de Colombia con buscador por departamento o ciudad, un catálogo de repuestos con categorías y filtros, y un embudo de tres pasos para distribuidores.",
+        "Lo desarrollé en React: rutas con React Router, formularios validados con Zod, datos con TanStack Query, acordeones de Radix UI, íconos de Tabler y scroll suave con Lenis.",
+        "Añadí animaciones entre páginas y metadatos Open Graph, para que cada enlace compartido se vea bien."
+      ],
+      "decisions": "<b>Una sola pieza</b>: las secciones se conectan con curvas en vez de cortes, así la página se lee de corrido. <b>Cada bloque termina en una acción</b>: cotizar, ver una tienda, pedir un repuesto o postularse. <b>Componentes accesibles de base</b>: acordeones y controles sobre Radix UI, que ya resuelve el teclado y los lectores de pantalla.",
+      "result": "Un sitio en producción en sunracolombia.com, con 100 en SEO y 97 en accesibilidad según Lighthouse, para que Sunra presente sus modelos, muestre su red de tiendas y reciba solicitudes de nuevos distribuidores."
+    },
     "perfil": {
-      "kicker": "Caso 01 · Identidad y automatización",
+      "kicker": "Caso 02 · Identidad y automatización",
       "title": "Un perfil que se <acc>cuida solo</acc>",
       "plainTitle": "Un perfil que se cuida solo",
       "description": "Cómo diseñé un perfil de GitHub con identidad propia, paneles SVG generativos y un workflow que lo actualiza cada día.",
@@ -247,7 +268,7 @@
       "result": "Un perfil con identidad que se actualiza solo cada día y cuenta la misma historia a un reclutador, a un desarrollador y a un lector de pantalla."
     },
     "tailwind": {
-      "kicker": "Caso 02 · Herramienta para desarrolladores",
+      "kicker": "Caso 03 · Herramienta para desarrolladores",
       "title": "Tu sistema de diseño, <acc>respetado</acc>",
       "plainTitle": "Tu sistema de diseño, respetado",
       "description": "Tailwind Strict Colors: una extensión de VS Code que detecta colores quemados de Tailwind v4 y los reemplaza por los tokens de tu @theme.",
@@ -266,7 +287,7 @@
       "result": "Una herramienta instalable desde Releases que convierte una regla del sistema de diseño en algo que el editor cuida por ti, con un reemplazo literal porque Tailwind genera la utilidad desde cada token."
     },
     "asistente": {
-      "kicker": "Caso 03 · Automatización",
+      "kicker": "Caso 04 · Automatización",
       "title": "De la reunión a Notion, <acc>sin tocar nada</acc>",
       "plainTitle": "De la reunión a Notion, sin tocar nada",
       "description": "Un asistente en Make que convierte notas de voz de Telegram en tareas asignadas en Notion con Groq y Gemini.",
@@ -286,7 +307,7 @@
       "result": "Una nota de voz se convierte en una tarea asignada en Notion sin abrir otra aplicación. Diseñar el flujo fue diseñar una experiencia: la mejor interfaz aquí es la que no se ve."
     },
     "tarjeta": {
-      "kicker": "Caso 04 · Diseño de marca",
+      "kicker": "Caso 05 · Diseño de marca",
       "title": "Mi marca, <acc>en tu bolsillo</acc>",
       "plainTitle": "Mi marca, en tu bolsillo",
       "description": "Cómo llevé la identidad de mi portafolio a una tarjeta de presentación impresa: lenguaje de cliente, color pensado para tinta y barniz en relieve.",

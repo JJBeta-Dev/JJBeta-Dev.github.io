@@ -1,3 +1,4 @@
+import sunra from '@/assets/images/photos/sunra-colombia.webp'
 import automation from '@/assets/images/photos/automatizacion.webp'
 import profile from '@/assets/images/photos/perfil-github.webp'
 import strictColors from '@/assets/images/photos/tailwind-strict-colors.webp'
@@ -33,6 +34,7 @@ export interface Project {
  * Capturas compartidas por las tarjetas y los casos de estudio.
  */
 export const PROJECT_IMAGES = {
+  sunra: { src: sunra, width: 1200, height: 750 },
   perfil: { src: profile, width: 1200, height: 480 },
   tailwind: { src: strictColors, width: 960, height: 392 },
   asistente: { src: automation, width: 1200, height: 585 },
@@ -40,12 +42,12 @@ export const PROJECT_IMAGES = {
 } as const satisfies Record<CaseSlug, ImageAsset>
 
 /**
- * Orden de la galería. El proyecto de movilidad eléctrica sigue bloqueado hasta su lanzamiento público.
+ * Orden de la galería: el caso de Sunra Colombia va primero.
  */
 export const PROJECTS: readonly Project[] = [
+  { id: 'sunra', slug: 'sunra', image: PROJECT_IMAGES.sunra, disciplines: ['design', 'dev'] },
   { id: 'perfil', slug: 'perfil', image: PROJECT_IMAGES.perfil, disciplines: ['design', 'dev'] },
   { id: 'tailwind', slug: 'tailwind', image: PROJECT_IMAGES.tailwind, disciplines: ['dev'] },
   { id: 'tarjeta', slug: 'tarjeta', image: PROJECT_IMAGES.tarjeta, disciplines: ['design'] },
-  { id: 'sunra', slug: null, image: null, disciplines: ['design', 'dev'] },
   { id: 'asistente', slug: 'asistente', image: PROJECT_IMAGES.asistente, disciplines: ['dev'] },
 ]
